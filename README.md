@@ -118,7 +118,7 @@ Para operar como um **SaaS (Software as a Service)** completo e acessível diret
 - **API Back-End Hospedada (Render Web Service):** `https://house-security-api.onrender.com`
 - **Banco de Dados Gerenciado em Nuvem:** **Supabase (PostgreSQL)**
 
-> **Vídeo Demonstração — Sistema na Nuvem e MVP Funcionando (3 a 5 min):** **https://youtu.be/5EywyaUOaXo**
+> **Vídeo Demonstração — Sistema na Nuvem e MVP Funcionando:** **https://youtu.be/5EywyaUOaXo**
 
 ## 12. Apresentação Final (Pitch Deck) e Retrospectiva
 Nesta etapa final, consolidamos a jornada de desenvolvimento, as decisões técnicas, os desafios superados e os próximos passos do produto:
