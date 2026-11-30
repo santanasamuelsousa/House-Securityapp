@@ -1,7 +1,7 @@
 # House Security
 
 > **Vídeo Final de Apresentação e Demonstração (5 a 10 min):** **[COLE AQUI O LINK DO VÍDEO FINAL NO YOUTUBE / DRIVE / LOOM]**  
-- **Apresentação do Projeto (Pitch Deck):** [Visualizar Apresentação em PDF](docs/pitch_deck.pdf)
+> **Apresentação do Projeto (Pitch Deck):** [Visualizar Apresentação em PDF](docs/pitch_deck.pdf)
 
 ---
 
@@ -118,7 +118,7 @@ Para operar como um **SaaS (Software as a Service)** completo e acessível diret
 - **API Back-End Hospedada (Render Web Service):** `https://house-security-api.onrender.com`
 - **Banco de Dados Gerenciado em Nuvem:** **Supabase (PostgreSQL)**
 
-> **Vídeo Demonstração — Sistema na Nuvem e MVP Funcionando (3 a 5 min):** **[COLE AQUI O LINK DO VÍDEO MOSTRANDO O APP CONECTADO À API NO RENDER E SALVANDO NO SUPABASE]**
+> **Vídeo Demonstração — Sistema na Nuvem e MVP Funcionando (3 a 5 min):** **https://youtu.be/5EywyaUOaXo**
 
 ## 12. Apresentação Final (Pitch Deck) e Retrospectiva
 Nesta etapa final, consolidamos a jornada de desenvolvimento, as decisões técnicas, os desafios superados e os próximos passos do produto:
