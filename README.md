@@ -43,7 +43,8 @@ Ou seja, a IA atua como o motor analítico central da plataforma, entregando em 
 - **Gestores comunitários e estabelecimentos coletivos:** responsáveis por espaços públicos (praças, parques) e edificações de acesso coletivo (clínicas, escolas, comércios e centros culturais) que buscam avaliar a vigilância natural, o controle de fluxo e a segurança dos frequentadores.
 
 ## 6. Modelagem de Dados (UML)
-![Diagrama de Classes](https://github.com/user-attachments/assets/cc6e83f4-b49c-4aa5-b8ba-7800c98213c3)
+![Diagrama de Classes](<img width="2352" height="1761" alt="image" src="https://github.com/user-attachments/assets/d7d77095-af83-4ff8-b58f-d9be6f91f224" />
+)
 
 ## 7. Arquitetura do Sistema e Diagramas (Modelo C4)
 O **House Security** adota uma **arquitetura Cliente-Servidor desacoplada baseada em API REST (Stateless)**, disponibilizada em nuvem no modelo **SaaS (Software as a Service)**. Internamente, o back-end segue o padrão de **Arquitetura em Camadas (*Layered Architecture*)**, separando as responsabilidades entre *Controllers*, *Services*, *Repositories*, *Models* e *DTOs*.
