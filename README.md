@@ -3,7 +3,7 @@
 > **Vídeo Final de Apresentação e Demonstração (5 a 10 min):** **[COLE AQUI O LINK DO VÍDEO FINAL NO YOUTUBE / DRIVE / LOOM]**  
 > **Apresentação do Projeto (Pitch Deck):** [Visualizar Apresentação em PDF](docs/pitch_deck.pdf)
 
----<img width="2352" height="1761" alt="diagrama_classes_corrigido" src="https://github.com/user-attachments/assets/f5aad25d-b990-42a0-902a-4310574b21af" />
+---
 
 
 ## Sumário
@@ -44,8 +44,7 @@ Ou seja, a IA atua como o motor analítico central da plataforma, entregando em 
 - **Gestores comunitários e estabelecimentos coletivos:** responsáveis por espaços públicos (praças, parques) e edificações de acesso coletivo (clínicas, escolas, comércios e centros culturais) que buscam avaliar a vigilância natural, o controle de fluxo e a segurança dos frequentadores.
 
 ## 6. Modelagem de Dados (UML)
-![Diagrama de Classes](<img width="2352" height="1761" alt="diagrama_classes_corrigido" src="https://github.com/user-attachments/assets/5e443ccb-b171-46eb-b9ad-27b85a96bbdb" />
-)
+![Diagrama de Classes]<img width="2352" height="1761" alt="diagrama_classes_corrigido" src="https://github.com/user-attachments/assets/f5aad25d-b990-42a0-902a-4310574b21af" />
 
 ## 7. Arquitetura do Sistema e Diagramas (Modelo C4)
 O **House Security** adota uma **arquitetura Cliente-Servidor desacoplada baseada em API REST (Stateless)**, disponibilizada em nuvem no modelo **SaaS (Software as a Service)**. Internamente, o back-end segue o padrão de **Arquitetura em Camadas (*Layered Architecture*)**, separando as responsabilidades entre *Controllers*, *Services*, *Repositories*, *Models* e *DTOs*.
