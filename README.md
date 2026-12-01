@@ -3,7 +3,8 @@
 > **Vídeo Final de Apresentação e Demonstração (5 a 10 min):** **[COLE AQUI O LINK DO VÍDEO FINAL NO YOUTUBE / DRIVE / LOOM]**  
 > **Apresentação do Projeto (Pitch Deck):** [Visualizar Apresentação em PDF](docs/pitch_deck.pdf)
 
----
+---<img width="2352" height="1761" alt="diagrama_classes_corrigido" src="https://github.com/user-attachments/assets/f5aad25d-b990-42a0-902a-4310574b21af" />
+
 
 ## Sumário
 - [1. Sobre o Projeto](#1-sobre-o-projeto)
