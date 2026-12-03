@@ -125,4 +125,4 @@ Para operar como um **SaaS (Software as a Service)** completo e acessível diret
 Nesta etapa final, consolidamos a jornada de desenvolvimento, as decisões técnicas, os desafios superados e os próximos passos do produto:
 
 - **Apresentação do Projeto (Pitch Deck):** [Visualizar Apresentação em PDF](docs/pitch_deck.pdf)
-- **Vídeo Final de Apresentação e Demonstração (5 a 10 min):** **[COLE AQUI O LINK DO VÍDEO FINAL COM SLIDES, DEMONSTRAÇÃO DO APP E RETROSPECTIVA DO GRUPO]**
+- **Vídeo Final de Apresentação e Demonstração:** **https://youtu.be/IxIe156efhc**
