@@ -1,6 +1,6 @@
 # House Security
 
-> **Vídeo Final de Apresentação e Demonstração (5 a 10 min):** **[COLE AQUI O LINK DO VÍDEO FINAL NO YOUTUBE / DRIVE / LOOM]**  
+> **Vídeo Final de Apresentação e Demonstração:** **https://youtu.be/IxIe156efhc**  
 > **Apresentação do Projeto (Pitch Deck):** [Visualizar Apresentação em PDF](docs/pitch_deck.pdf)
 
 ---
@@ -110,7 +110,7 @@ A aplicação desenvolvida em **Flutter** conecta a experiência visual do usuá
 - **Tela Principal e Envio de Planta:** Permite selecionar a imagem de uma planta (residência, espaço público ou estabelecimento), validar o formato e tamanho antes do envio, disparar a requisição `POST /api/analise` e visualizar o laudo técnico formatado em cartões.
 - **Histórico de Análises:** Lista os diagnósticos anteriores vinculados à conta logada (`GET /api/analises`), permitindo visualizar os detalhes de cada laudo ou excluir registros antigos (`DELETE /api/analises/{id}`).
 
-> **Vídeo Explicativo — Primeira Tela e Comunicação com a API (3 a 5 min):** **[COLE AQUI O LINK DO VÍDEO EXPLICANDO O CÓDIGO E A CHAMADA HTTP DA TELA]**
+> **Vídeo Explicativo — Primeira Tela e Comunicação com a API:** **https://youtu.be/l7OSlwRImTM**
 
 ## 11. Infraestrutura em Nuvem (SaaS) e MVP
 Para operar como um **SaaS (Software as a Service)** completo e acessível diretamente pela internet sem necessidade de configuração ou execução local, tanto o front-end quanto o back-end e o banco de dados foram implantados em nuvem:
